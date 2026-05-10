@@ -2,7 +2,7 @@
   "_security_warning": "This file contains a GitHub PAT and MUST NOT be committed. The provided token has been shared in chat — REVOKE IT IMMEDIATELY at https://github.com/settings/tokens and replace it here, or set GITHUB_TOKEN env var instead and clear `github.pat` below.",
   "github": {
     "repo_url": "https://github.com/CantWreckMe/reverse_engg_json_to_graphdb_test",
-    "pat": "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",
+    "pat": "<SECRET_PROVISION>",
     "ref": ""
   },
   "table_name": ["t_dsri","t_atm_loc"],
